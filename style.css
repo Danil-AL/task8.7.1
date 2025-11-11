@@ -1,0 +1,40 @@
+.game-card {
+    height: 100vh;
+    font-family: 'Open Sans', monospace;
+}
+
+#answerField {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.btn {
+    font-family: 'Open Sans', monospace;
+    margin: 5px;
+}
+
+.card {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.card-footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+}
+
+/* блок ввода */
+.input-group {
+    margin-bottom: 1rem;
+    margin-top: 350px;
+}
+
+.input-group-text {
+    width: 50px;
+    text-align: center;
+}
